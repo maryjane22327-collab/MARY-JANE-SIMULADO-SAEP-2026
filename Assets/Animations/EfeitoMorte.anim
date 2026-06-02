@@ -1,0 +1,90 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!74 &7400000
+AnimationClip:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: EfeitoMorte
+  serializedVersion: 7
+  m_Legacy: 0
+  m_Compressed: 0
+  m_UseHighQualityCurve: 1
+  m_RotationCurves: []
+  m_CompressedRotationCurves: []
+  m_EulerCurves: []
+  m_PositionCurves: []
+  m_ScaleCurves: []
+  m_FloatCurves: []
+  m_PPtrCurves:
+  - serializedVersion: 2
+    curve:
+    - time: 0
+      value: {fileID: 3445735861513719753, guid: fe19b4580cbfc1245b620508d84136de, type: 3}
+    - time: 0.05
+      value: {fileID: -7632196617170879678, guid: 5d04c4c7a54239749a5b454b28e13013, type: 3}
+    - time: 0.1
+      value: {fileID: 3488135116493323948, guid: 064d074f6fc40d34889cad84dcbc1c6f, type: 3}
+    - time: 0.15
+      value: {fileID: -2874548346332106278, guid: 782459f297f0f5e45bd5d4bf7b73efde, type: 3}
+    - time: 0.2
+      value: {fileID: -7552817261390594079, guid: e26d4823f14f4ff41a41b284a42fe742, type: 3}
+    - time: 0.25
+      value: {fileID: 8730381260882775573, guid: 1e9321c8642448e45b93c5324c88d030, type: 3}
+    - time: 0.3
+      value: {fileID: -7399215784005403432, guid: 0fbe12ac055e0d24d84781d5ae87440b, type: 3}
+    attribute: m_Sprite
+    path: 
+    classID: 212
+    script: {fileID: 0}
+    flags: 2
+  m_SampleRate: 60
+  m_WrapMode: 0
+  m_Bounds:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+  m_ClipBindingConstant:
+    genericBindings:
+    - serializedVersion: 2
+      path: 0
+      attribute: 0
+      script: {fileID: 0}
+      typeID: 212
+      customType: 23
+      isPPtrCurve: 1
+      isIntCurve: 0
+      isSerializeReferenceCurve: 0
+    pptrCurveMapping:
+    - {fileID: 3445735861513719753, guid: fe19b4580cbfc1245b620508d84136de, type: 3}
+    - {fileID: -7632196617170879678, guid: 5d04c4c7a54239749a5b454b28e13013, type: 3}
+    - {fileID: 3488135116493323948, guid: 064d074f6fc40d34889cad84dcbc1c6f, type: 3}
+    - {fileID: -2874548346332106278, guid: 782459f297f0f5e45bd5d4bf7b73efde, type: 3}
+    - {fileID: -7552817261390594079, guid: e26d4823f14f4ff41a41b284a42fe742, type: 3}
+    - {fileID: 8730381260882775573, guid: 1e9321c8642448e45b93c5324c88d030, type: 3}
+    - {fileID: -7399215784005403432, guid: 0fbe12ac055e0d24d84781d5ae87440b, type: 3}
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_AdditiveReferencePoseClip: {fileID: 0}
+    m_AdditiveReferencePoseTime: 0
+    m_StartTime: 0
+    m_StopTime: 0.3166667
+    m_OrientationOffsetY: 0
+    m_Level: 0
+    m_CycleOffset: 0
+    m_HasAdditiveReferencePose: 0
+    m_LoopTime: 1
+    m_LoopBlend: 0
+    m_LoopBlendOrientation: 0
+    m_LoopBlendPositionY: 0
+    m_LoopBlendPositionXZ: 0
+    m_KeepOriginalOrientation: 0
+    m_KeepOriginalPositionY: 1
+    m_KeepOriginalPositionXZ: 0
+    m_HeightFromFeet: 0
+    m_Mirror: 0
+  m_EditorCurves: []
+  m_EulerEditorCurves: []
+  m_HasGenericRootTransform: 0
+  m_HasMotionFloatCurves: 0
+  m_Events: []
